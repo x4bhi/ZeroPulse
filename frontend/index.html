@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#181818" />
+    <meta name="application-name" content="ZeroPulse" />
+    <meta name="author" content="x4bhi (https://github.com/x4bhi)" />
+    <meta name="copyright" content="Copyright (c) 2026 x4bhi. Licensed under Apache License 2.0." />
+    <meta name="license" content="Apache-2.0" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta
+      name="description"
+      content="ZeroPulse by @x4bhi: Open source CVE intelligence radar tracking NVD, CVEListV5, CISA KEV, FIRST EPSS, SSVC, and vendor remediation advisories."
+    />
+    <meta
+      name="keywords"
+      content="ZeroPulse, CVE intelligence, vulnerability tracker, CISA KEV, FIRST EPSS, SSVC, CVSS, vendor advisory, Red Hat security, MSRC, cybersecurity dashboard, x4bhi"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ZeroPulse" />
+    <meta property="og:title" content="ZeroPulse: CVE Intelligence Radar by @x4bhi" />
+    <meta
+      property="og:description"
+      content="Open source vulnerability intelligence radar combining CVEListV5, NVD, CISA KEV, FIRST EPSS, SSVC, and vendor remediation feeds."
+    />
+    <meta property="og:image" content="/og_preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="2880" />
+    <meta property="og:image:height" content="1800" />
+    <meta property="og:image:alt" content="ZeroPulse CVE Intelligence Radar Dashboard" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ZeroPulse: CVE Intelligence Radar by @x4bhi" />
+    <meta
+      name="twitter:description"
+      content="Open source vulnerability intelligence radar combining CVEListV5, NVD, CISA KEV, FIRST EPSS, SSVC, and vendor remediation feeds."
+    />
+    <meta name="twitter:image" content="/og_preview.png" />
+    <link rel="author" href="https://github.com/x4bhi" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "ZeroPulse",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Web, Windows, Linux, macOS",
+        "url": "https://github.com/x4bhi/ZeroPulse",
+        "downloadUrl": "https://github.com/x4bhi/ZeroPulse",
+        "screenshot": "https://raw.githubusercontent.com/x4bhi/ZeroPulse/main/docs/screenshots/dashboard_dark.png",
+        "description": "Open source CVE intelligence radar tracking NVD, CVEListV5, CISA KEV, FIRST EPSS, SSVC, and vendor remediation advisories.",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "author": {
+          "@type": "Person",
+          "name": "x4bhi",
+          "url": "https://github.com/x4bhi"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "x4bhi",
+          "url": "https://github.com/x4bhi"
+        }
+      }
+    </script>
+    <title>ZeroPulse</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('boardui:theme');
+          document.documentElement.classList.toggle('dark', t !== 'light');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-background-full text-text-primary antialiased selection:bg-accent-400/25 selection:text-text-primary">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

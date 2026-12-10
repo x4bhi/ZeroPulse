@@ -1,0 +1,19 @@
+ZeroPulse
+Copyright (c) 2026 x4bhi
+Original Author: x4bhi (@x4bhi, Abhisht Pandey)
+GitHub Profile: https://github.com/x4bhi
+Upstream Repository: https://github.com/x4bhi/ZeroPulse
+
+This product includes software developed by x4bhi for the ZeroPulse open source
+vulnerability intelligence platform.
+
+Under Section 4(c) and 4(d) of the Apache License, Version 2.0, any copy,
+fork, modification, redistribution, or public deployment of ZeroPulse (in
+Source or Object form) MUST:
+
+1. Retain this NOTICE file intact with all copyright and authorship notices.
+2. Preserve visible credit to the original author:
+     "Powered by ZeroPulse by @x4bhi (https://github.com/x4bhi/ZeroPulse)"
+   within documentation (README), UI attribution/footer, or release notes.
+3. State clearly if any source files were modified from the upstream ZeroPulse
+   release.

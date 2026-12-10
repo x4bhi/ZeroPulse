@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "ZeroPulse",
+  "short_name": "ZeroPulse",
+  "description": "ZeroPulse open source CVE intelligence radar by @x4bhi (https://github.com/x4bhi/ZeroPulse).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050811",
+  "theme_color": "#050811",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/og_preview.png",
+      "sizes": "2880x1800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "ZeroPulse CVE Intelligence Dashboard"
+    }
+  ]
+}
